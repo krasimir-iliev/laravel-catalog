@@ -1,0 +1,26 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@fancyapps/ui": "^6.1.15",
+        "bootstrap": "^4.6.2",
+        "bootstrap-datepicker": "^1.10.1",
+        "bootstrap-datetime-picker": "^2.4.4",
+        "datatables.net-bs4": "^3.1.6",
+        "datatables.net-responsive-bs4": "^4.1.1",
+        "highcharts": "^13.1.1",
+        "jquery": "^3.8.0",
+        "laravel-vite-plugin": "^3.2.1",
+        "nvd3": "^1.8.6",
+        "sass": "^1.108.2",
+        "select2": "^4.2.0",
+        "sortablejs": "^1.15.7",
+        "sweetalert2": "^11.26.26",
+        "vite": "^8.4.0"
+    }
+}

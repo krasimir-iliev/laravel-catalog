@@ -1,0 +1,12 @@
+.js-card-draggable {
+    cursor: grab;
+
+    &:active,
+    &.sortable-chosen {
+        cursor: grabbing;
+    }
+
+    &.sortable-ghost {
+        opacity: 0.4;
+    }
+}
